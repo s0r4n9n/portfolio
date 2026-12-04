@@ -1,0 +1,18 @@
+body {
+	width: 917px;
+	margin-right: auto;
+	margin-left: auto; 
+}
+
+h1 {
+	margin-bottom: 0;
+	border-bottom: 2px solid #000;
+}
+main {
+	margin-top: 2em;
+	margin-bottom: 3em
+}
+
+footer {
+	border-top: 2px solid #000
+}
