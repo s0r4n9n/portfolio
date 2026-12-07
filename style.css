@@ -16,3 +16,9 @@ main {
 footer {
 	border-top: 2px solid #000
 }
+
+@media (max-width: 480px) {
+	body {
+		width: 100%
+	}
+}
